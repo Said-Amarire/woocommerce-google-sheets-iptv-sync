@@ -43,8 +43,8 @@ Now, let's set up your spreadsheet.
    ```javascript
    var consumerKey = 'PASTE_YOUR_WOOCOMMERCE_CONSUMER_KEY_HERE';
    var consumerSecret = 'PASTE_YOUR_WOOCOMMERCE_CONSUMER_SECRET_HERE';
-   var siteUrl = '[https://yourwebsite.com/](https://yourwebsite.com/)'; // Put your website URL here
-   var SECRET_TOKEN = 'CREATE_ANY_PASSWORD_HERE'; // e.g., 'MySecretToken123'
+   var siteUrl = 'https://yourwebsite.com/';
+   var SECRET_TOKEN = 'CREATE_ANY_PASSWORD_HERE';
    ```
 5. Click the Save icon (the small floppy disk) or press Ctrl + S.
 6. Click the Deploy button (top right) ➡️ New Deployment.
