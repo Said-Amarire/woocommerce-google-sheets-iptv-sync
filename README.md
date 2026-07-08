@@ -75,7 +75,7 @@ Finally, we tell WordPress to send updates to Google Sheets.
 1. Go to your WordPress Dashboard ➡️ Appearance ➡️ Theme File Editor (or use a plugin like Code Snippets).
 2. On the right side, find and click on your functions.php file (Preferably inside a Child Theme).
 3. Scroll down to the very end/bottom of the file.
-4. Paste the entire code from WooCommerce_Sync.php (found in this repository) right at the end.
+4. Paste the entire code from wc-sheets-sync.php (found in this repository) right at the end.
 5. Go to the top of the pasted PHP code and modify only these variables:
 ```php
   $google_web_app_url = 'PASTE_YOUR_GOOGLE_WEB_APP_URL_HERE';
@@ -107,5 +107,3 @@ Feel free to reach out! I am available for custom developments, modifications, a
 📧 **Contact Email:** [contact@amarire.dev](mailto:contact@amarire.dev)
 
 ---
- 
-   
